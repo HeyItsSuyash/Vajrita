@@ -30,7 +30,7 @@ export function BackPill({ onPress, label = "Back" }: { onPress?: () => void; la
 export function HeroBadge({ label }: { label: string }) {
   return (
     <View className="self-center rounded-full border border-border bg-panel px-5 py-2" style={surfaceShadow}>
-      <Text className="text-sm font-bold uppercase tracking-[2px] text-accent">{label}</Text>
+      <Text className="text-sm font-bold uppercase tracking-[2px] text-white">{label}</Text>
     </View>
   );
 }
@@ -42,7 +42,7 @@ export function AccentDivider() {
 export function ContactChip({ label }: { label: string }) {
   return (
     <View className="rounded-full bg-accentMuted px-5 py-3">
-      <Text className="text-xl font-bold text-accent">{label}</Text>
+      <Text className="text-xl font-bold text-white">{label}</Text>
     </View>
   );
 }

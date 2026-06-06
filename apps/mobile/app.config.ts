@@ -7,7 +7,7 @@ type AppConfig = ExpoConfig & {
 const config: AppConfig = {
   name: "VAJRITA",
   slug: "vajrita",
-  owner: "amritashray",
+  owner: "heyitssuyash",
   scheme: "vajrita",
   version: "1.0.0",
   orientation: "portrait",
@@ -59,7 +59,7 @@ const config: AppConfig = {
   extra: {
     apiUrl: process.env.EXPO_PUBLIC_API_URL || "http://localhost:4000",
     eas: {
-      projectId: "ee7fea0c-ba7c-4682-9e1e-ce9cd003bc75",
+      projectId: "cefdbfef-b0e8-4aba-89cd-ee955d5d0777",
     },
   },
 };

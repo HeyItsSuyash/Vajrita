@@ -55,9 +55,9 @@ export default function SosSetupScreen() {
               <Pressable
                 key={channel}
                 onPress={() => toggleChannel(channel)}
-                className={`rounded-full px-4 py-3 ${selectedChannels.includes(channel) ? "bg-accent" : "bg-accentMuted"}`}
+                className={`rounded-full px-4 py-3 ${selectedChannels.includes(channel) ? "bg-accent" : "bg-panelElevated"}`}
               >
-                <Text className={`font-semibold capitalize ${selectedChannels.includes(channel) ? "text-white" : "text-accent"}`}>
+                <Text className={`font-semibold capitalize ${selectedChannels.includes(channel) ? "text-white" : "text-muted"}`}>
                   {channel}
                 </Text>
               </Pressable>

@@ -10,9 +10,9 @@ interface ButtonProps extends PropsWithChildren {
 
 const variants = {
   primary: "bg-accent",
-  secondary: "bg-panelMuted",
-  danger: "bg-red-700",
-  ghost: "bg-transparent border border-border",
+  secondary: "bg-panelElevated border border-[rgba(255,255,255,0.05)]",
+  danger: "bg-accentMuted",
+  ghost: "bg-transparent border border-[rgba(255,255,255,0.04)]",
 };
 
 const textVariants = {
@@ -24,9 +24,9 @@ const textVariants = {
 
 const spinnerColors = {
   primary: "#ffffff",
-  secondary: "#16131a",
+  secondary: "#ffffff",
   danger: "#ffffff",
-  ghost: "#16131a",
+  ghost: "#ffffff",
 };
 
 export function Button({

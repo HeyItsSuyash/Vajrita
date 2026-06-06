@@ -28,7 +28,7 @@ export default function OnboardingScreen() {
           <View className="gap-3">
             {["OTP secured access", "Verified trusted contacts", "Live location sharing", "Fake incoming call"].map(
               (item) => (
-                <View key={item} className="rounded-2xl bg-panelMuted p-4">
+                <View key={item} className="rounded-2xl bg-panelElevated p-4">
                   <Text className="text-base font-semibold text-text">{item}</Text>
                 </View>
               ),

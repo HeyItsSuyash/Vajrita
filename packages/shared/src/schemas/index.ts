@@ -7,7 +7,8 @@ export const phoneNumberSchema = z
   .regex(/^\+?[1-9]\d{7,14}$/, "Enter a valid phone number");
 
 export const authExchangeSchema = z.object({
-  firebaseToken: z.string().min(10),
+  phone: phoneNumberSchema,
+  otp: z.string().length(6),
   name: z.string().trim().min(2).max(80).optional(),
 });
 

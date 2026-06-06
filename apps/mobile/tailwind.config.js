@@ -4,14 +4,19 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        background: "#f7f9fe",
-        panel: "#ffffff",
-        panelMuted: "#edf2ff",
-        accent: "#2f55e7",
-        accentMuted: "#e8edff",
-        text: "#202b45",
-        muted: "#6d7a96",
-        border: "#dbe3f1",
+        background: "#0D0D0D",
+        panel: "#1A1A1A",
+        panelElevated: "#232323",
+        accent: "#E50914",
+        accentMuted: "#B20610",
+        text: "#FFFFFF",
+        muted: "#A1A1A1",
+        border: "rgba(255,255,255,0.04)",
+        success: "#00C853",
+      },
+      fontFamily: {
+        sans: ["Inter", "System"],
+        display: ["Satoshi", "System"],
       },
       fontSize: {
         emergency: ["48px", { lineHeight: "52px", fontWeight: "800" }],

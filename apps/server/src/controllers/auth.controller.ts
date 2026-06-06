@@ -3,8 +3,9 @@ import { authService } from "../services/auth.service.js";
 
 export const authController = {
   async exchange(req: Request, res: Response) {
-    const data = await authService.exchangeFirebaseToken(
-      req.body.firebaseToken,
+    const data = await authService.exchangeDummyOtp(
+      req.body.phone,
+      req.body.otp,
       req.body.name,
       req.headers["user-agent"],
     );

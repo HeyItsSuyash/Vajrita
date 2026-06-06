@@ -49,20 +49,16 @@ async function issueTokens(payload: AccessTokenPayload, userAgent?: string) {
 }
 
 export const authService = {
-  async exchangeFirebaseToken(firebaseToken: string, preferredName?: string, userAgent?: string) {
-    const decoded = await getFirebaseAdmin().auth().verifyIdToken(firebaseToken);
-    const phone = decoded.phone_number;
-
-    if (!phone) {
-      throw new AppError("Phone number missing from Firebase token", 400, "PHONE_MISSING");
+  async exchangeDummyOtp(phone: string, otp: string, preferredName?: string, userAgent?: string) {
+    if (otp !== "123456") {
+      throw new AppError("Invalid OTP code", 400, "INVALID_OTP");
     }
 
-    const fallbackName = preferredName?.trim() || decoded.name?.trim() || `User ${phone.slice(-4)}`;
+    const fallbackName = preferredName?.trim() || `User ${phone.slice(-4)}`;
 
     const user = await UserModel.findOneAndUpdate(
-      { firebaseUid: decoded.uid },
+      { phone },
       {
-        firebaseUid: decoded.uid,
         phone,
         name: fallbackName,
         verified: true,

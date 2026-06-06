@@ -1,5 +1,5 @@
 import { router } from "expo-router";
-import { Alert, Pressable, Text, View } from "react-native";
+import { Alert, Pressable, Text, View, Image as RNImage } from "react-native";
 import { Loader } from "../../src/components/ui/Loader";
 import { AccentDivider, HeroBadge, SurfaceCard } from "../../src/components/ui/SoftUI";
 import { Screen } from "../../src/components/ui/Screen";
@@ -30,7 +30,10 @@ export default function HomeScreen() {
   return (
     <Screen scrollable>
       <View className="flex-1 justify-center gap-8 py-8">
-        <HeroBadge label="VAJRITA" />
+        <View className="items-center justify-center gap-2">
+          <RNImage source={require("../../assets/logo.png")} style={{ width: 120, height: 120 }} resizeMode="contain" />
+          <HeroBadge label="VAJRITA" />
+        </View>
         <View className="gap-4">
           <Text
             className="text-center text-[28px] font-bold leading-[42px] text-text"
